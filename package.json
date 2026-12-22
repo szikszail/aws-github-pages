@@ -18,13 +18,13 @@
     "@types/node": "26.6.12",
     "jest": "^30.5.2",
     "ts-jest": "^29.4.15",
-    "aws-cdk": "^2.1150.0",
+    "aws-cdk": "^2.1151.0",
     "ts-node": "^10.9.2",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   },
   "dependencies": {
     "constructs": "^10.8.1",
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "source-map-support": "^0.5.16",
     "@octokit/rest": "^22.0.1"
   }
